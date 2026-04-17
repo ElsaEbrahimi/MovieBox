@@ -188,6 +188,6 @@ Both `index.html` and `journal.html` are separate entry points configured in Vit
 
 ## Authors
 
-Elsa
-Jan
+Elsa,
+Jan,
 Monica
